@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="BankManagementApp/src"/>
+	<classpathentry kind="src" path="movie_ticket_booking_system/src"/>
+	<classpathentry kind="src" path="student_management/src"/>
+	<classpathentry kind="src" path="Supermarket/src"/>
+	<classpathentry kind="output" path="BankManagementApp/bin"/>
+</classpath>
